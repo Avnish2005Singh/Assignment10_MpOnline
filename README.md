@@ -299,7 +299,7 @@ This project demonstrates the complete deployment lifecycle of a Machine Learnin
 
 ## 👩‍💻 Author
 
-**Vansheeka Jain**
+**Avnish Singh**
 
 B.Tech Computer Science and Engineering
 
@@ -312,7 +312,7 @@ VIT Bhopal University
 ### GitHub Repository
 
 ```
-https://github.com/vansheekajain/Heart_Disease_Prediction
+https://github.com/Avnish2005Singh/Assignment10_MpOnline.git
 ```
 
 ### Render Deployment
