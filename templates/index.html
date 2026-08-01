@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Heart Disease Prediction API</title>
+</head>
+
+<body>
+
+    <h1>Heart Disease Prediction API</h1>
+
+    <p>This project is deployed using Flask and Render.</p>
+
+    <h3>API Endpoint</h3>
+
+    <p><b>POST</b> /predict</p>
+
+    <h3>Sample JSON Request</h3>
+
+<pre>
+{
+    "age":63,
+    "sex":1,
+    "cp":3,
+    "trestbps":145,
+    "chol":233,
+    "fbs":1,
+    "restecg":0,
+    "thalach":150,
+    "exang":0,
+    "oldpeak":2.3,
+    "slope":0,
+    "ca":0,
+    "thal":1
+}
+</pre>
+
+<h3>Expected Response</h3>
+
+<pre>
+{
+    "prediction":"Heart Disease Detected"
+}
+</pre>
+
+<p>
+Open Postman and send a <b>POST</b> request to
+<b>/predict</b> using the above JSON.
+</p>
+
+</body>
+
+</html>
